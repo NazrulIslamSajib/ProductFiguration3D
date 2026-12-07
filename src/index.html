@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll base animation</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body> 
+    <div id="loader">
+      <div class="loader-content">
+        <div class="spinner"></div>
+        <p id="loader-text">Loading... 0%</p>
+        <div class="loader-bar"><div id="loader-fill"></div></div>
+      </div>
+   </div>
+    <div class="layout">
+
+      <!-- LEFT: 3D canvas -->
+      <div class="canvas-box">
+        <canvas class="webgl"></canvas>
+      </div>
+
+      <!-- RIGHT: product details -->
+      <div class="details-box">
+        <section class="product-details">
+          <ul>
+            <li>Product</li>
+            <li>Dimension</li>
+            <li>Left Accessories
+                  <div class="Leftaccessories">  
+                        <ul style="display: flex; gap: 12px; padding: 16px 0px;">
+                            <li  data-obj="tissue"  style="font-size: 18px; color: tomato; " class="left-side-mesh">1. Tissue</li>
+                            <li  data-obj="flower" style="font-size: 18px; color:tomato;" class="left-side-mesh" >2. Sub Table</li>
+                            
+                        </ul>
+                        
+                  </div>
+            </li>  
+
+            <li>Middle Accessories</li>
+            <li>Right Accessories</li>
+            <li>
+              Materials
+              <div class="texture-container">
+                <div class="texture-item">
+                  <h2>Texture 1</h2>
+                  <img src="texture1.png" alt="Texture 1" />
+                </div>
+                <div class="texture-item">
+                  <h2>Texture 2</h2>
+                  <img src="texture2.png" alt="Texture 2" />
+                </div>
+                <div class="texture-item">
+                  <h2>Texture 3</h2>
+                  <img src="texture3.jpg" alt="Texture 3" />
+                </div>
+                <div class="texture-item">
+                  <h2>Texture 4</h2>
+                  <img src="texture4.jpg" alt="Texture 4" />
+                </div>
+              </div>
+            </li> 
+            <li>
+              Materials Under
+              <div class="texture-container-1">
+                <div class="texture-item-1">
+                  <h2>Texture 1</h2>
+                  <img src="texture1.png" alt="Texture 1" />
+                </div>
+                <div class="texture-item-1">
+                  <h2>Texture 2</h2>
+                  <img src="texture2.png" alt="Texture 2" />
+                </div>
+                <div class="texture-item-1">
+                  <h2>Texture 3</h2>
+                  <img src="texture3.jpg" alt="Texture 3" />
+                </div>
+                <div class="texture-item-1">
+                  <h2>Texture 4</h2>
+                  <img src="texture4.jpg" alt="Texture 4" />
+                </div>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
